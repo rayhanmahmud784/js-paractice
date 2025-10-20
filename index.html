@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Document</title>
+  <script src="intet.js"></script>
+</head>
+<body>
+  <!-- <h1>Test here</h1>
+  <ul id="info" style="width: 100px; height: 50px; padding: 50px; margin-left: 50px;">
+    <li>All Hacker Team In Bangladesh</li>
+    <li>All test appentChild test position</li>
+  </ul>
+  <h2>test another here</h2>
+
+  <button id="li">Click Me</button>
+
+  <a id="myAnchor" 
+  href="https://www.w3schools.com">A Link: Go to w3schools.com</a> -->
+
+  <!-- // aita sob bojse but prepent boje nai
+  <script>
+    const con = document.querySelector("#info");
+    const text = ["Rayhan","Shoawoani","Shawon","Sh akil","Rasel"];
+    const lol = text.map(name => {
+      const li = document.createElement("li");
+      li.textContent = name;
+      return li;
+    });
+    con.prepend(...lol);
+  </script>  -->
+
+  <!-- aite after use kore je kono test ke add kore -->
+  <!-- <script>
+    let con = document.querySelector(".info");
+    let ray = document.createElement("h1");
+    ray.textContent = "Hello World";
+    con.after(ray).appentChild(ray);
+  </script> -->
+
+<!-- 
+  // aita porver and porer and porer ager goglo ke need child add kore
+  <script>
+let arman = document.querySelector("#info")
+arman.insertAdjacentHTML("beforebegin", "this is change test")
+arman.insertAdjacentHTML("<li>afterbegin", "this is afterbefin</li>")
+arman.insertAdjacentHTML("afterend", "this is afterend")
+arman.insertAdjacentHTML("beforeend", "this is beforeend")
+
+// aita replace kore chield elements ke
+</script> -->
+<!-- <script>
+  let lol = document.querySelector("#info");
+  let list = document.createElement("p");
+list.textContent = "this is replace chield elaments"
+  lol.replaceChild(list,lol.children[0])
+</script> -->
+
+<!-- ai ta duplicate toire kore -->
+<!-- 
+<script>
+  let ar = document.querySelector("#info")
+let ma = ar.cloneNode(true);
+ma.id = "thisid"
+document.body.appendChild(ma);
+</script> -->
+<!-- 
+// aita dea child delect kore -->
+<!-- <script>
+  let ama = document.querySelector("#info")
+  ama.removeChild(ama.children[0])
+</script> -->
+<!-- <script>
+let lol = document.querySelector("#info");
+let arman = document.createElement("li");
+arman.textContent = "this is before add";
+lol.insertBefore(arman, lol.firstElementChild);
+document.body.appendChild(lol);
+</script> -->
+
+<!-- // insertater diea function diea call kore
+<script>
+$(document).ready(function(){
+  $("button").click(function(){
+    $("<span>Hello world!</span>").insertAfter("p");
+  });
+});
+</script> -->
+
+<!-- // kono attribute somporke jante hole getAttribute use korte hoi
+<script>
+    let arman = document.querySelector("#info");
+    let arif = arman.getAttribute("id");
+    console.log(arman);
+</script> -->
+
+<!-- // set attribute diea new attribute create kora hoi
+<script>
+  let lol = document.querySelector("#info");
+  let armin = lol.setAttribute("name", "this is another attrubute");
+  console.log(lol);
+</script> -->
+
+<!-- /// disabled diea setAttribute use kore kono kisu disabaled kore rakte parvo
+<script>
+  let ami = document.querySelector("#li");
+  let lol = ami.setAttribute("disabled", "");
+  console.log(ami);
+</script> -->
+<!-- 
+// elements er vitor attribute takle oita delect kore removeAttribute diea
+<script>
+  let ami = document.querySelector("#myAnchor");
+ami.removeAttribute("href");
+  console.log(ami);
+</script>  -->
+
+<!-- // hashattribute diea check kore kono elements er vitor oi attriburte ase kina takle true dekhave na takle false dekhave-->
+<!-- <script>
+  let ami = document.querySelector("#myAnchor");
+let lol = ami.hasAttributes("href");
+  console.log(lol);
+</script>  -->
+
+<!-- // aita dea width and height er access new ea jai offsetHeight/offsetWidth
+<script>
+  let ar = document.querySelector("#info");
+  let Width = ar.offsetWidth;
+  let height = ar.offsetHeight;
+  console.log(height);
+</script> -->
+
+<!-- // clientHeight/clientwidth diea width/higth er acces new ea hoi
+<script>
+  let ar = document.querySelector("#info");
+  let Width = ar.clientHeight;
+  let height = ar.offsetHeight;
+  console.log(Width);
+</script>  -->
+
+<!-- // aita diea margin-left/marginright ae access newea jai getComputedStyle
+<script>
+  let info = document.querySelector("#info");
+  let Width = getComputedStyle(info);
+  console.log(Width.marginLeft);
+</script>  -->
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////// -->
+<!-- // Event gotai addEventListener diea
+<script>
+  let arman = document.querySelector("#li");
+  function ray(){
+    alert('hello this site already been hack so now can you your home, Thnaks');
+  }
+arman.addEventListener('click', ray);
+</script> -->
+
+<!-- // arline ea onclick event lisenned diea click korea sho korte pare
+<input type="button" id="lol" onclick="alert('thsi is hacksite')"> -->
+
+<!-- // sudo bair tekhe access new ea jai ai event 
+<input type="button" id="lol" onclick="lol()">
+<script>
+  let arman = document.querySelector("#li");
+  function lol(){
+    alert('this is another event');
+  }
+</script> -->
+
+<!-- //aita arekvabe event lisener way
+<script>
+  let BTN = document.querySelector('#li');
+BTN.addEventListener("click", ()=>{
+alert('lol')
+})
+</script> -->
+<!-- 
+//////////////////////////////////////////////////////////////////////////// -->
+
+<!-- <h1>this is addEventListener peoject</h1>
+<h2 id="lol">demo</h2>
+<script>
+document.addEventListener("click", rayhan);
+function rayhan(){
+  document.querySelector("#lol").innerHTML = "this is another event listner";
+}
+</script> -->
+
+<!-- <h1>show bangladesh standerd</h1>
+<button id="ar">CLICK ME</button>
+<p id="lo"></p>
+<script>
+document.querySelector("#ar").addEventListener("click", arman);
+function arman(){
+document.querySelector("#lo").innerHTML = Date();
+}
+</script> -->
+
+<!-- <h1>here you can click</h1>
+<button id="au">CLICK ME</button>
+
+<script>
+let arman = document.querySelector("#au");
+arman.addEventListener("click", ()=>{
+  alert('this is another way to show event listner')
+})
+</script> -->
+
+<!-- /////////////////////////////////////////////////////////////////// -->
+
+<!-- <h1 id="ar">lol</h1>
+
+<script>
+  let arman = document.querySelector("#ar");
+  arman.addEventListener = ("beforeunload", function(event){
+    event.alert('this site is hack so now you can go your home')  
+  })
+</script> -->
+
+<!-- <h1 id="lo">hello world</h1>
+<script>
+window.addEventListener("beforeunload",(event)=>{
+  event.returnValue = "Write something clever here..";
+});
+</script> -->
+
+<!-- <h1 id="lo">hello world</h1>
+<script>
+  let rama = document.querySelector("#lo");
+  rama.addEventListener("mouseover", ()=>{
+    rama.style.color = "red";
+  });
+</script> -->
+
+<!-- <input type="text" id="lo" value="hover me" placeholder="type keyboard event">
+<script>
+  let rama = document.querySelector("#lo");
+  rama.addEventListener("keydown", (e)=>{
+    console.log(e.key);
+  });
+</script> -->
+
+
+<!-- 
+// java script scrollTop and scrollLeft
+<div id="laila">
+  <p>this is paragraph</p>
+</div>
+
+<div id="lol">
+  <button id="scrollUp">scrollUp</button>
+  <button id="scrollDown">scrollDown</button>
+</div>
+
+<style>
+  #laila{
+   width: 300px;
+    height: 300px;
+    background-color: lightgray;
+    overflow: scroll;
+  }
+
+  #laila p{
+    width: 400px;
+    height: 400px;
+  }
+</style>
+
+<script>
+  let arman = document.querySelector("#lol");
+  arman.addEventListener("click", (e)=>{
+    let scrollDiv = document.querySelector("#laila");
+    let clickedButton = e.target
+
+    switch(clickedButton.id){
+      case "scrollUp":
+        scrollDiv.scrollTop +=20;
+        break;
+
+           case "scrollDown":
+        scrollDiv.scrollLeft +=20;
+        break;
+    }
+  });
+</script> -->
+
+<!-- 
+//////////////// focus and blur event /////////////////
+<input type="login" id="lo" value="type here" placeholder="username">
+<input type="pass" id="la" value="type here" placeholder="password">
+
+<script>
+  const username = document.querySelector("#lo");
+  username.addEventListener("focus", (e)=>{
+e.target.style.backgroundColor = "lightblue";
+  });
+</script>
+
+<script>
+  const username = document.querySelector("#la");
+  username.addEventListener("blur", (e)=>{
+e.target.style.backgroundColor = "lightblue";
+  });
+</script> -->
+
+<!-- /////// tag event location ////////////
+<h1>Navigation Bar</h1>
+<ul id="lol">
+<a href="#Home">home</a>
+<a href="#About">about</a>
+<a href="#Services">Services</a>
+</ul>
+
+<div id="container">
+  <h1>this is tag url location</h1>
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea illo deserunt ipsa. Ipsum, perspiciatis eveniet numquam quis, reprehenderit distinctio voluptate pariatur impedit, sapiente quod corrupti dolorem debitis ut doloremque. Totam!
+  </p>
+</div>
+<style>
+#id{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+</style>
+
+<script>
+  const container = ()=>{
+let don = document.querySelector("#container");
+const hash = window.location.hash.substring(1) //ai ta akkore substring korve karon er porver jinis gulo remove kore dibe
+
+switch(hash){
+  case "Home":
+    don.innerHTML = "<h1>this is home page</h1>"
+    break;
+
+  case "About":
+    don.innerHTML = "<h1>this is about page</h1>"
+    break;
+
+    case "Services":
+    don.innerHTML = "<h1>this is services page</h1>"
+    break;
+}
+}
+window.addEventListener("hashchange", container);
+</script> -->
+
+
+<!-- //// event delegation ////
+  <ul id="lo">
+    <li><a id="Home">Home</a></li>
+        <li><a id="About">About</a></li>
+        <li><a id="Services">Services</a></li>
+  </ul>
+  <style>
+#lo a{
+cursor: pointer;
+}
+  </style>
+
+  <script>
+      let armant = document.querySelector("#lo");
+armant.addEventListener("click", (event)=>{
+let ar = event.target;
+
+switch(ar.id){
+  case "Home":
+    alert("this is home page");
+    break;
+
+    case "About":
+    alert("this is about page");
+    break;
+
+    case "Services":
+    alert("this is services page");
+    break;
+
+}
+      });
+  </script> -->
+
+</body>
+</html>
